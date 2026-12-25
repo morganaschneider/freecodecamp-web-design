@@ -12,7 +12,8 @@ Here I keep my projects and exercises from the **Responsive Web Design** track o
 | # | Project | Folder | Status |
 | :--- | :--- | :--- | :--- |
 | 01 | Cat Photo App | [`/cat-photo-app`](./cat-photo-app) | Done |
-| 02 | Recipe Page | `/recipe-page` | Done |
+| 02 | Recipe Page | [`/recipe-page`](./recipe-page) | Done |
+| 03 | Travel Agency Page | `/travel-agency-page` | Next |
 
 ---
 By **Morgana Schneider**
